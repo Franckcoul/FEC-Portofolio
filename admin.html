@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administration | Franck Emmanuel Coulibaly</title>
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+
+<body class="admin-page">
+
+<header class="admin-header">
+    <div class="container admin-header-content">
+        <a href="/" class="admin-logo">
+            FEC <span>| Administration</span>
+        </a>
+
+        <button id="logout-button" class="button button-secondary" hidden>
+            Déconnexion
+        </button>
+    </div>
+</header>
+
+<main class="container admin-container">
+
+    <!-- CONNEXION -->
+
+    <section id="login-section" class="login-panel">
+
+        <h1>Accès administrateur</h1>
+
+        <p>
+            Connectez-vous pour consulter les messages reçus.
+        </p>
+
+        <form id="login-form">
+
+            <label for="admin-password">
+                Mot de passe
+            </label>
+
+            <input
+                type="password"
+                id="admin-password"
+                name="password"
+                required
+                autocomplete="current-password"
+            >
+
+            <button type="submit" class="button">
+                Se connecter
+            </button>
+
+        </form>
+
+        <p id="login-feedback" aria-live="polite"></p>
+
+    </section>
+
+
+    <!-- TABLEAU DE BORD -->
+
+    <section id="dashboard-section" hidden>
+
+        <div class="admin-title">
+            <div>
+                <h1>Tableau de bord</h1>
+                <p>Gestion des messages de contact.</p>
+            </div>
+
+            <button id="refresh-button" class="button button-secondary">
+                Actualiser
+            </button>
+        </div>
+
+        <!-- <div class="admin-stat-card">
+            <span>Messages reçus</span>
+            <strong id="message-count">0</strong>
+        </div> -->
+
+
+        <div class="admin-stats">
+
+            <div class="admin-stat-card">
+                <span>Total des messages</span>
+                <strong id="message-count">0</strong>
+            </div>
+
+            <div class="admin-stat-card">
+                <span>Nouveaux messages</span>
+                <strong id="new-count">0</strong>
+            </div>
+
+            <div class="admin-stat-card">
+                <span>Messages lus</span>
+                <strong id="read-count">0</strong>
+            </div>
+
+            <div class="admin-stat-card">
+                <span>Messages traités</span>
+                <strong id="processed-count">0</strong>
+            </div>
+
+        </div>
+
+
+
+        <div class="messages-panel">
+
+            <h2>Boîte de réception</h2>
+
+            <div class="message-toolbar">
+
+                <div class="search-box">
+                    <label for="message-search">Rechercher un message</label>
+                    <input
+                        type="search"
+                        id="message-search"
+                        placeholder="Nom, adresse email ou sujet..."
+                    >
+                </div>
+
+                <div class="filter-box">
+                    <label for="status-filter">Filtrer par statut</label>
+                    <select id="status-filter">
+                        <option value="Tous">Tous les messages</option>
+                        <option value="Nouveau">Nouveaux</option>
+                        <option value="Lu">Lus</option>
+                        <option value="Traité">Traités</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <p id="messages-feedback" aria-live="polite"></p>
+
+            <div class="table-wrapper">
+
+                <table class="messages-table">
+
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Expéditeur</th>
+                            <th>Sujet</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="messages-list"></tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <section id="message-detail" class="message-detail" hidden>
+            <h2>Détail du message</h2>
+
+            <p><strong>Expéditeur :</strong> <span id="detail-name"></span></p>
+            <p><strong>Email :</strong> <span id="detail-email"></span></p>
+            <p><strong>Sujet :</strong> <span id="detail-subject"></span></p>
+            <p><strong>Catégorie :</strong> <span id="detail-category"></span></p>
+            <p><strong>Date :</strong> <span id="detail-date"></span></p>
+
+            <div class="message-content">
+                <strong>Message :</strong>
+                <p id="detail-message"></p>
+            </div>
+        </section>
+
+    </section>
+
+</main>
+
+<script src="/assets/js/admin.js"></script>
+
+</body>
+</html>

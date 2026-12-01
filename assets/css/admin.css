@@ -1,0 +1,259 @@
+
+.admin-page {
+    background: #f4f7f5;
+    min-height: 100vh;
+}
+
+.admin-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 18px 0;
+}
+
+.admin-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-logo {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.admin-logo span {
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.admin-container {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+
+.login-panel {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-md);
+}
+
+.login-panel h1,
+.admin-title h1 {
+    color: var(--primary-color);
+}
+
+.login-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.login-panel input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.admin-stat-card {
+    margin: 30px 0;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 250px;
+}
+
+.admin-stat-card strong {
+    font-size: 2rem;
+    color: var(--secondary-color);
+}
+
+.admin-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.messages-panel,
+.message-detail {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.messages-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.messages-table th,
+.messages-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.messages-table th {
+    background: var(--light-green);
+    color: var(--primary-color);
+}
+
+.action-button,
+.delete-button {
+    border: none;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.action-button {
+    background: var(--soft-green);
+    color: var(--primary-color);
+}
+
+.delete-button {
+    background: #fce8e8;
+    color: #a42626;
+}
+
+.message-detail {
+    line-height: 1.8;
+}
+
+.message-content {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f4f7f5;
+    border-radius: 8px;
+}
+
+#login-feedback,
+#messages-feedback {
+    margin-top: 15px;
+    color: #a42626;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .admin-title {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .messages-panel {
+        padding: 15px;
+    }
+
+    .messages-table th,
+    .messages-table td {
+        padding: 9px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Indicateurs statistiques */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.admin-stats .admin-stat-card {
+    max-width: none;
+    margin: 0;
+    border-left: 4px solid var(--secondary-color);
+}
+
+/* Barre de recherche et filtres */
+
+.message-toolbar {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.search-box,
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-box input,
+.filter-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+/* Statuts */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-new {
+    background: #fff0d6;
+    color: #925b00;
+}
+
+.status-read {
+    background: #e3efff;
+    color: #245b9a;
+}
+
+.status-processed {
+    background: #e2f4e7;
+    color: #216b37;
+}
+
+/* Bouton de traitement */
+
+.process-button {
+    margin-top: 20px;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 900px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-stats,
+    .message-toolbar {
+        grid-template-columns: 1fr;
+    }
+}

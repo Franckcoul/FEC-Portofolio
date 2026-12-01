@@ -1,0 +1,520 @@
+
+/* =========================================================
+   PAGE PUBLICATIONS
+   Portfolio de Franck Emmanuel Coulibaly
+========================================================= */
+
+
+/* =========================================================
+   1. BANNIÈRE
+========================================================= */
+
+.publications-hero {
+    padding: 110px 0;
+    color: var(--white);
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(0, 59, 44, 0.93),
+            rgba(0, 59, 44, 0.88)
+        ),
+        url("../images/foret-banniere.jpg") center/cover no-repeat;
+}
+
+.publications-hero .container {
+    max-width: 850px;
+}
+
+.publications-hero .section-label {
+    color: var(--accent-color);
+}
+
+.publications-hero h1 {
+    margin: 15px 0;
+    color: var(--white);
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.publications-hero p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. INTRODUCTION
+========================================================= */
+
+.publications-intro .section-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.publications-intro .section-heading p {
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   3. CATÉGORIES DOCUMENTAIRES
+========================================================= */
+
+.publication-categories {
+    background: var(--light-green);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.category-card {
+    padding: 28px 22px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.category-card > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 50%;
+    font-size: 1.6rem;
+}
+
+.category-card h3 {
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.category-card p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   4. BARRE DES PUBLICATIONS
+========================================================= */
+
+.publications-toolbar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.publications-toolbar h2 {
+    margin-top: 8px;
+    color: var(--primary-color);
+    font-size: 1.9rem;
+}
+
+
+/* =========================================================
+   5. FILTRES
+========================================================= */
+
+.publication-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.publication-filter {
+    padding: 10px 18px;
+    color: var(--text-color);
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.publication-filter:hover,
+.publication-filter.active {
+    color: var(--white);
+    background: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.publication-filter:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   6. GRILLE DES PUBLICATIONS
+========================================================= */
+
+.publications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.publication-card {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.publication-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.publication-card[hidden] {
+    display: none;
+}
+
+
+/* =========================================================
+   7. ICÔNES DOCUMENTAIRES
+========================================================= */
+
+.publication-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 80px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: var(--radius-md);
+    font-size: 2rem;
+}
+
+
+/* =========================================================
+   8. CONTENU DES DOCUMENTS
+========================================================= */
+
+.publication-content {
+    min-width: 0;
+}
+
+.publication-type {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--secondary-color);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.publication-content h3 {
+    margin-bottom: 13px;
+    color: var(--primary-color);
+    font-size: 1.12rem;
+    line-height: 1.5;
+}
+
+.publication-content p {
+    margin-bottom: 18px;
+    color: var(--text-light);
+    font-size: 0.92rem;
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   9. MÉTADONNÉES
+========================================================= */
+
+.publication-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 17px;
+}
+
+.publication-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text-light);
+    font-size: 0.83rem;
+}
+
+.publication-meta i {
+    color: var(--secondary-color);
+}
+
+
+/* =========================================================
+   10. STATUT DES DOCUMENTS
+========================================================= */
+
+.document-status {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.status-work {
+    color: #73531B;
+    background: #FFF3D8;
+}
+
+.status-internal {
+    color: #245B8A;
+    background: #E7F1FB;
+}
+
+.document-unavailable {
+    display: block;
+    color: var(--text-light);
+    font-size: 0.82rem;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   11. MESSAGE SANS RÉSULTAT
+========================================================= */
+
+.no-publications {
+    margin-top: 30px;
+    padding: 25px;
+    color: var(--text-light);
+    background: var(--light-green);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+
+/* =========================================================
+   12. PRINCIPES DOCUMENTAIRES
+========================================================= */
+
+.publication-principles {
+    background: var(--light-green);
+}
+
+.principles-content {
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.principles-text h2 {
+    margin: 12px 0 20px;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    line-height: 1.4;
+}
+
+.principles-text p {
+    margin-bottom: 15px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.principles-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    margin: auto;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 50%;
+    font-size: 4rem;
+}
+
+
+/* =========================================================
+   13. APPEL À LA COLLABORATION
+========================================================= */
+
+.publications-cta {
+    color: var(--white);
+    background: var(--primary-color);
+    text-align: center;
+}
+
+.publications-cta .container {
+    max-width: 850px;
+}
+
+.publications-cta h2 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+}
+
+.publications-cta p {
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+}
+
+.publications-cta .btn {
+    color: var(--primary-color);
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.publications-cta .btn:hover {
+    color: var(--primary-color);
+    background: var(--white);
+    border-color: var(--white);
+}
+
+
+/* =========================================================
+   14. RESPONSIVE DESIGN
+========================================================= */
+
+@media screen and (max-width: 1100px) {
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .publications-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .publications-hero {
+        padding: 80px 0;
+    }
+
+    .publications-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .principles-content {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .principles-icon {
+        width: 120px;
+        height: 120px;
+        font-size: 3rem;
+    }
+}
+
+
+@media screen and (max-width: 520px) {
+
+    .publications-hero {
+        padding: 65px 0;
+    }
+
+    .publications-hero p {
+        font-size: 0.95rem;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .publication-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 22px;
+    }
+
+    .publication-icon {
+        width: 58px;
+        height: 65px;
+        font-size: 1.6rem;
+    }
+
+    .publication-filters {
+        gap: 8px;
+    }
+
+    .publication-filter {
+        padding: 8px 13px;
+        font-size: 0.82rem;
+    }
+
+    .principles-content {
+        padding: 22px;
+    }
+
+    .principles-text h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* =========================================================
+   15. ACCESSIBILITÉ
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .category-card,
+    .publication-card,
+    .publication-filter {
+        transition: none;
+    }
+
+    .category-card:hover,
+    .publication-card:hover {
+        transform: none;
+    }
+}

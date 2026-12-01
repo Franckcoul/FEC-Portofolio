@@ -1,0 +1,967 @@
+
+/* =====================================================
+   FEC PORTFOLIO
+   FEUILLE DE STYLE GENERALE
+   Auteur : Franck Emmanuel Coulibaly
+   ===================================================== */
+
+
+/* =====================================================
+   1. VARIABLES ET IDENTITE VISUELLE
+   ===================================================== */
+
+:root {
+
+    /* Couleurs principales */
+    --primary-color: #003B2C;
+    --secondary-color: #075B3B;
+    --accent-color: #76D900;
+
+    /* Couleurs secondaires */
+    --light-green: #F1F8F1;
+    --soft-green: #E5F2E5;
+    --white: #FFFFFF;
+
+    /* Textes */
+    --text-color: #26352E;
+    --text-light: #68766E;
+    --border-color: #DCE8DD;
+
+    /* Ombres */
+    --shadow-sm: 0 3px 10px rgba(0, 59, 44, 0.07);
+    --shadow-md: 0 8px 25px rgba(0, 59, 44, 0.12);
+    --shadow-lg: 0 15px 40px rgba(0, 59, 44, 0.16);
+
+    /* Arrondis */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+
+    /* Dimensions */
+    --container-width: 1200px;
+    --header-height: 82px;
+
+    /* Transitions */
+    --transition: all 0.3s ease;
+
+}
+
+
+/* =====================================================
+   2. RESET CSS
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-height);
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background: var(--accent-color);
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   3. CONTENEUR GENERAL
+   ===================================================== */
+
+.container {
+    width: min(92%, var(--container-width));
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 85px 0;
+}
+
+
+/* =====================================================
+   4. BARRE DE NAVIGATION
+   ===================================================== */
+
+.site-header {
+    width: 100%;
+    height: var(--header-height);
+
+    background: var(--primary-color);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar {
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+
+/* Logo */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--white);
+
+    font-size: 25px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.logo i {
+    color: var(--accent-color);
+    font-size: 32px;
+}
+
+.logo strong {
+    color: var(--accent-color);
+}
+
+
+/* Menu de navigation */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 12px 17px;
+
+    border-radius: var(--radius-sm);
+
+    color: var(--white);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #168A17;
+    color: var(--white);
+}
+
+.nav-links a i {
+    font-size: 16px;
+}
+
+
+/* Bouton menu mobile */
+
+.menu-toggle {
+    display: none;
+
+    border: none;
+    background: transparent;
+
+    color: var(--white);
+    font-size: 26px;
+
+    padding: 8px;
+}
+
+
+/* =====================================================
+   5. TITRES ET SOUS-TITRES
+   ===================================================== */
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.25;
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+p {
+    color: var(--text-color);
+}
+
+
+/* Sous-titre de section */
+
+.section-subtitle {
+    display: inline-block;
+
+    color: var(--secondary-color);
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+}
+
+
+/* En-tête de section */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--text-light);
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   6. BOUTONS GENERAUX
+   ===================================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 25px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    border: 2px solid transparent;
+
+    transition: var(--transition);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/* Bouton principal */
+
+.btn-primary {
+    background: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background: #8BF000;
+    color: var(--primary-color);
+}
+
+
+/* Bouton contour */
+
+.btn-outline {
+    background: transparent;
+    border-color: var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+
+/* Bouton contour sombre */
+
+.btn-outline-dark {
+    background: transparent;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline-dark:hover {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+
+/* Bouton clair */
+
+.btn-light {
+    background: var(--white);
+    color: var(--primary-color);
+}
+
+.btn-light:hover {
+    background: var(--accent-color);
+}
+
+
+/* Actions de section */
+
+.section-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+/* =====================================================
+   7. CARTES GENERALES
+   ===================================================== */
+
+.expertise-card,
+.project-card,
+.summary-item {
+    transition: var(--transition);
+}
+
+.expertise-card,
+.project-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-sm);
+}
+
+.expertise-card:hover,
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/* =====================================================
+   8. BANDEAUX ET BLOCS VISUELS
+   ===================================================== */
+
+.professional-summary {
+    background: var(--light-green);
+    padding: 35px 0;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.summary-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 15px;
+
+    border-right: 1px solid var(--border-color);
+}
+
+.summary-item:last-child {
+    border-right: none;
+}
+
+.summary-item > i {
+    color: #168A17;
+    font-size: 30px;
+    min-width: 35px;
+}
+
+.summary-item h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.summary-item p {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.summary-item span {
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   9. SECTION DE PRESENTATION
+   ===================================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image img {
+    width: 100%;
+    max-height: 480px;
+
+    object-fit: cover;
+
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.about-content h2 {
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: var(--text-light);
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.about-content .btn {
+    margin-top: 15px;
+}
+
+
+/* =====================================================
+   10. SECTION EXPERTISE
+   ===================================================== */
+
+.expertise-section {
+    background: var(--light-green);
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.expertise-card {
+    padding: 30px 25px;
+}
+
+.expertise-card > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 14px;
+
+    background: var(--soft-green);
+    color: #168A17;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.expertise-card h3 {
+    margin-bottom: 12px;
+}
+
+.expertise-card p {
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   11. SECTION PROJETS
+   ===================================================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 22px;
+}
+
+.project-category {
+    display: inline-block;
+
+    color: var(--secondary-color);
+    background: var(--soft-green);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    padding: 5px 12px;
+
+    border-radius: 30px;
+
+    margin-bottom: 12px;
+}
+
+.project-content h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--secondary-color);
+    font-weight: 700;
+    font-size: 14px;
+
+    transition: var(--transition);
+}
+
+.project-link:hover {
+    color: #168A17;
+    gap: 14px;
+}
+
+
+/* =====================================================
+   12. SECTION COLLABORATION
+   ===================================================== */
+
+.collaboration-section {
+    background: linear-gradient(
+        120deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+
+    padding: 75px 0;
+    text-align: center;
+}
+
+.collaboration-content {
+    max-width: 800px;
+}
+
+.collaboration-content h2 {
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.collaboration-content p {
+    color: #E5F2E5;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   13. PIED DE PAGE
+   ===================================================== */
+
+.site-footer {
+    background: #00271E;
+    color: var(--white);
+
+    padding-top: 65px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+
+    padding-bottom: 45px;
+}
+
+.site-footer h3 {
+    color: var(--white);
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.footer-about p {
+    color: #C8D9CE;
+    margin-top: 20px;
+    max-width: 350px;
+}
+
+.footer-navigation ul {
+    display: grid;
+    gap: 12px;
+}
+
+.footer-navigation a {
+    color: #C8D9CE;
+    transition: var(--transition);
+}
+
+.footer-navigation a:hover {
+    color: var(--accent-color);
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    color: #C8D9CE;
+    margin-bottom: 15px;
+}
+
+.footer-contact p i {
+    color: var(--accent-color);
+    margin-right: 10px;
+}
+
+
+/* Réseaux sociaux */
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #557568;
+    border-radius: 50%;
+
+    color: var(--white);
+    font-size: 18px;
+
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--accent-color);
+    color: var(--primary-color);
+    border-color: var(--accent-color);
+}
+
+
+/* Copyright */
+
+.footer-bottom {
+    border-top: 1px solid #315347;
+
+    padding: 22px 15px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #C8D9CE;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   14. ELEMENTS COMMUNS AUX FORMULAIRES
+   ===================================================== */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    background: var(--white);
+    color: var(--text-color);
+
+    outline: none;
+    transition: var(--transition);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(7, 91, 59, 0.10);
+}
+
+
+/* =====================================================
+   15. ACCESSIBILITE
+   ===================================================== */
+
+:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* =====================================================
+   16. RESPONSIVE DESIGN
+   ===================================================== */
+
+
+/* Tablettes */
+
+@media screen and (max-width: 992px) {
+
+    :root {
+        --header-height: 75px;
+    }
+
+    .nav-links {
+        gap: 3px;
+    }
+
+    .nav-links a {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        gap: 30px;
+    }
+
+}
+
+
+/* Smartphones et petits écrans */
+
+@media screen and (max-width: 768px) {
+
+    :root {
+        --header-height: 70px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    /* Navigation mobile */
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        background: var(--primary-color);
+
+        padding: 15px;
+
+        box-shadow: var(--shadow-md);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px;
+    }
+
+    /* Sections */
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .summary-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 18px 5px;
+    }
+
+    .summary-item:last-child {
+        border-bottom: none;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .expertise-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .expertise-card {
+        padding: 25px;
+    }
+
+    .project-card img {
+        height: 230px;
+    }
+
+    /* Pied de page */
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+
+/* Très petits écrans */
+
+@media screen and (max-width: 480px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo i {
+        font-size: 25px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 13px 15px;
+    }
+
+    .collaboration-section {
+        padding: 55px 0;
+    }
+
+    .project-content {
+        padding: 18px;
+    }
+
+}

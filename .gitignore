@@ -1,0 +1,16 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Variables et secrets
+.env
+
+# Base de données locale
+instance/
+*.db
+
+# Fichiers temporaires
+*.log
+.DS_Store

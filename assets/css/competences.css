@@ -1,0 +1,415 @@
+
+/* =========================================================
+   PAGE COMPÉTENCES
+   Portfolio de Franck Emmanuel Coulibaly
+========================================================= */
+
+
+/* =========================================================
+   1. BANNIÈRE
+========================================================= */
+
+.skills-hero {
+    padding: 110px 0;
+    color: var(--white);
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(0, 59, 44, 0.92),
+            rgba(0, 59, 44, 0.88)
+        ),
+        url("../images/foret-banniere.jpg") center/cover no-repeat;
+}
+
+.skills-hero .container {
+    max-width: 850px;
+}
+
+.skills-hero .section-label {
+    color: var(--accent-color);
+}
+
+.skills-hero h1 {
+    margin: 15px 0;
+    color: var(--white);
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.skills-hero p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. INTRODUCTION
+========================================================= */
+
+.skills-intro {
+    padding-bottom: 40px;
+}
+
+.skills-intro .section-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.skills-intro .section-heading p {
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   3. DOMAINES D'EXPERTISE
+========================================================= */
+
+.expertise-section {
+    background: var(--light-green);
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.expertise-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 26px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.expertise-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent-color);
+    box-shadow: var(--shadow-md);
+}
+
+.expertise-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 16px;
+    font-size: 1.65rem;
+}
+
+.expertise-card h3 {
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    font-size: 1.15rem;
+    line-height: 1.45;
+}
+
+.expertise-card p {
+    margin-bottom: 18px;
+    color: var(--text-light);
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+.expertise-card ul {
+    margin-top: auto;
+    padding-left: 20px;
+}
+
+.expertise-card li {
+    margin-bottom: 10px;
+    color: var(--text-color);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.expertise-card li::marker {
+    color: var(--secondary-color);
+}
+
+
+/* =========================================================
+   4. OUTILS NUMÉRIQUES
+========================================================= */
+
+.tools-section {
+    background: var(--white);
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.tool-card {
+    padding: 28px 18px;
+    background: var(--light-green);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.tool-card > i {
+    margin-bottom: 17px;
+    color: var(--secondary-color);
+    font-size: 2.2rem;
+}
+
+.tool-card h3 {
+    margin-bottom: 9px;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.tool-card p {
+    color: var(--text-light);
+    font-size: 0.87rem;
+    line-height: 1.6;
+}
+
+.content-note {
+    max-width: 850px;
+    margin: 30px auto 0;
+    padding: 16px 20px;
+    color: var(--text-light);
+    background: var(--light-green);
+    border-left: 4px solid var(--accent-color);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   5. COMPÉTENCES TRANSVERSALES
+========================================================= */
+
+.soft-skills-section {
+    background: var(--light-green);
+}
+
+.soft-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.soft-skill {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.soft-skill:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.soft-skill > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 50%;
+    font-size: 1.35rem;
+}
+
+.soft-skill h3 {
+    margin-bottom: 8px;
+    color: var(--primary-color);
+    font-size: 1.08rem;
+}
+
+.soft-skill p {
+    color: var(--text-light);
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   6. APPEL À L'ACTION
+========================================================= */
+
+.skills-cta {
+    color: var(--white);
+    background: var(--primary-color);
+    text-align: center;
+}
+
+.skills-cta .container {
+    max-width: 800px;
+}
+
+.skills-cta h2 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+}
+
+.skills-cta p {
+    margin-bottom: 28px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+}
+
+.skills-cta .btn {
+    color: var(--primary-color);
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.skills-cta .btn:hover {
+    color: var(--primary-color);
+    background: var(--white);
+    border-color: var(--white);
+}
+
+
+/* =========================================================
+   7. RESPONSIVE DESIGN
+========================================================= */
+
+@media screen and (max-width: 992px) {
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .skills-hero {
+        padding: 80px 0;
+    }
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .expertise-card {
+        padding: 24px 20px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .soft-skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .skills-hero {
+        padding: 65px 0;
+    }
+
+    .skills-hero p {
+        font-size: 0.95rem;
+    }
+
+    .expertise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .expertise-card {
+        padding: 25px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .tool-card {
+        padding: 22px 12px;
+    }
+
+    .tool-card > i {
+        font-size: 1.8rem;
+    }
+
+    .tool-card h3 {
+        font-size: 0.95rem;
+    }
+
+    .tool-card p {
+        font-size: 0.8rem;
+    }
+
+    .soft-skill {
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .soft-skill > i {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+}
+
+
+/* =========================================================
+   8. ACCESSIBILITÉ
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .expertise-card,
+    .tool-card,
+    .soft-skill {
+        transition: none;
+    }
+
+    .expertise-card:hover,
+    .tool-card:hover,
+    .soft-skill:hover {
+        transform: none;
+    }
+}

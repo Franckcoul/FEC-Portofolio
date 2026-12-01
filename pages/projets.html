@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Découvrez les projets de Franck Emmanuel Coulibaly en foresterie, environnement, géomatique, analyse de données et développement numérique.">
+
+    <title>Projets | Franck Emmanuel Coulibaly</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/projets.css">
+</head>
+
+<body>
+
+    <!-- EN-TÊTE ET NAVIGATION -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-mark">FC</span>
+                <span class="logo-text">Franck Coulibaly</span>
+            </a>
+
+            <button class="menu-toggle"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-links">
+                <a href="../index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="competences.html">Compétences</a>
+                <a href="projets.html" class="active">Projets</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- BANNIÈRE -->
+        <section class="projects-hero">
+            <div class="container">
+
+                <span class="section-label">Réalisations et travaux</span>
+
+                <h1>Mes projets</h1>
+
+                <p>
+                    Des travaux de recherche, des activités techniques
+                    et des initiatives numériques autour de la gestion
+                    durable des ressources naturelles.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="projects-intro section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">Mon approche</span>
+
+                    <h2>Des connaissances appliquées à des problématiques concrètes</h2>
+
+                    <p>
+                        Cette rubrique présente une sélection de travaux
+                        et de projets liés à mon parcours professionnel
+                        et à mes centres d'intérêt. Ils couvrent notamment
+                        les domaines de la foresterie, de l'environnement,
+                        de la géomatique, de l'analyse de données et du
+                        développement informatique.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FILTRES -->
+        <section class="projects-section section-padding">
+            <div class="container">
+
+                <div class="projects-toolbar">
+
+                    <div class="projects-heading">
+                        <span class="section-label">Portfolio technique</span>
+                        <h2>Explorer les projets</h2>
+                    </div>
+
+                    <div class="project-filters" role="group"
+                         aria-label="Filtrer les projets">
+
+                        <button class="filter-btn active"
+                                type="button"
+                                data-filter="all"
+                                aria-pressed="true">
+                            Tous
+                        </button>
+
+                        <button class="filter-btn"
+                                type="button"
+                                data-filter="foresterie"
+                                aria-pressed="false">
+                            Foresterie
+                        </button>
+
+                        <button class="filter-btn"
+                                type="button"
+                                data-filter="environnement"
+                                aria-pressed="false">
+                            Environnement
+                        </button>
+
+                        <button class="filter-btn"
+                                type="button"
+                                data-filter="geomatique"
+                                aria-pressed="false">
+                            Géomatique
+                        </button>
+
+                        <button class="filter-btn"
+                                type="button"
+                                data-filter="numerique"
+                                aria-pressed="false">
+                            Numérique
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GRILLE DES PROJETS -->
+                <div class="projects-grid" id="projects-grid">
+
+
+                    <!-- PROJET 1 -->
+                    <article class="portfolio-project"
+                             data-category="foresterie">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/inventaire-forestier.jpg"
+                                 alt="Travaux d'inventaire forestier"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Foresterie
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-ongoing">
+                                Travaux techniques
+                            </span>
+
+                            <h3>Traitement et analyse de données d'inventaire forestier</h3>
+
+                            <p>
+                                Traitement de données d'inventaire,
+                                regroupement des arbres par classes
+                                de diamètre et analyse des caractéristiques
+                                des peuplements forestiers.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Excel</span>
+                                <span>Python</span>
+                                <span>Analyse forestière</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+
+                    <!-- PROJET 2 -->
+                    <article class="portfolio-project"
+                             data-category="environnement">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/graines-hevea.jpg"
+                                 alt="Graines d'hévéa destinées à la valorisation"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Recherche appliquée
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-research">
+                                Recherche
+                            </span>
+
+                            <h3>Valorisation des graines d'hévéa dans la région de l'Iffou</h3>
+
+                            <p>
+                                Étude des possibilités de valorisation
+                                des graines d'hévéa, en examinant les
+                                enjeux environnementaux et les
+                                opportunités socio-économiques pour
+                                les jeunes et les femmes.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Enquêtes</span>
+                                <span>Statistiques</span>
+                                <span>Modélisation économique</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+
+                    <!-- PROJET 3 -->
+                    <article class="portfolio-project"
+                             data-category="geomatique">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/cartographie.jpg"
+                                 alt="Exemple de cartographie géographique"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Géomatique
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-ongoing">
+                                Travaux techniques
+                            </span>
+
+                            <h3>Cartographie et analyse spatiale des ressources forestières</h3>
+
+                            <p>
+                                Exploitation de données géographiques,
+                                traitement de coordonnées et production
+                                de cartes thématiques pour représenter
+                                des informations relatives aux espaces
+                                forestiers.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>QGIS</span>
+                                <span>GeoPandas</span>
+                                <span>Cartographie</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+
+                    <!-- PROJET 4 -->
+                    <article class="portfolio-project"
+                             data-category="environnement">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/analyse-environnementale.jpg"
+                                 alt="Analyse des activités et des ressources naturelles"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Analyse socio-environnementale
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-research">
+                                Études et analyses
+                            </span>
+
+                            <h3>Analyse des enjeux socio-économiques et environnementaux</h3>
+
+                            <p>
+                                Collecte, organisation et analyse
+                                d'informations relatives aux activités
+                                humaines, aux ressources naturelles
+                                et aux dynamiques socio-économiques.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>KoboToolbox</span>
+                                <span>Statistiques</span>
+                                <span>Analyse qualitative</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+
+                    <!-- PROJET 5 -->
+                    <article class="portfolio-project"
+                             data-category="numerique">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/bio-biblio.jpg"
+                                 alt="Interface de gestion documentaire Bio-Biblio"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Développement numérique
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-development">
+                                En développement
+                            </span>
+
+                            <h3>Bio-Biblio : application de gestion documentaire</h3>
+
+                            <p>
+                                Conception d'une application destinée
+                                à organiser une bibliothèque numérique,
+                                gérer les documents, suivre les lectures
+                                et faciliter la consultation des fichiers.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>HTML / CSS</span>
+                                <span>SQLite</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+
+                    <!-- PROJET 6 -->
+                    <article class="portfolio-project"
+                             data-category="numerique">
+
+                        <div class="project-image">
+                            <img src="../assets/images/projets/opencv.jpg"
+                                 alt="Analyse et traitement numérique d'images"
+                                 loading="lazy">
+
+                            <span class="project-category">
+                                Intelligence artificielle
+                            </span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-status status-learning">
+                                Formation et expérimentation
+                            </span>
+
+                            <h3>Développement de solutions de vision par ordinateur</h3>
+
+                            <p>
+                                Approfondissement des techniques
+                                de traitement d'images et de vision
+                                par ordinateur avec Python et OpenCV,
+                                en vue d'applications dans les domaines
+                                agronomique et forestier.
+                            </p>
+
+                            <div class="project-technologies">
+                                <span>Python</span>
+                                <span>OpenCV</span>
+                                <span>Traitement d'images</span>
+                            </div>
+
+                            <a href="contact.html" class="project-link">
+                                En savoir plus
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+                </div>
+
+
+                <!-- MESSAGE SI AUCUN PROJET -->
+                <p class="no-projects" id="no-projects" hidden>
+                    Aucun projet ne correspond à cette catégorie.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- APPROCHE DE TRAVAIL -->
+        <section class="project-method-section section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">Méthodologie</span>
+                    <h2>Une approche structurée des projets</h2>
+
+                    <p>
+                        Les travaux présentés s'inscrivent dans une
+                        démarche qui associe analyse des besoins,
+                        collecte de données, traitement de l'information
+                        et production de résultats exploitables.
+                    </p>
+                </div>
+
+                <div class="method-grid">
+
+                    <article class="method-card">
+                        <i class="fas fa-bullseye"></i>
+                        <h3>1. Définition du problème</h3>
+                        <p>
+                            Identifier les besoins, les objectifs
+                            et les questions auxquelles le projet
+                            doit répondre.
+                        </p>
+                    </article>
+
+                    <article class="method-card">
+                        <i class="fas fa-database"></i>
+                        <h3>2. Collecte des données</h3>
+                        <p>
+                            Mobiliser les données documentaires,
+                            les observations de terrain et les
+                            outils de collecte adaptés.
+                        </p>
+                    </article>
+
+                    <article class="method-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>3. Traitement et analyse</h3>
+                        <p>
+                            Organiser, traiter et analyser les
+                            informations pour produire des résultats
+                            cohérents et vérifiables.
+                        </p>
+                    </article>
+
+                    <article class="method-card">
+                        <i class="fas fa-file-alt"></i>
+                        <h3>4. Valorisation des résultats</h3>
+                        <p>
+                            Présenter les résultats sous forme
+                            de rapports, de cartes, de tableaux
+                            ou d'outils numériques.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- APPEL À LA COLLABORATION -->
+        <section class="projects-cta section-padding">
+            <div class="container">
+
+                <h2>Vous avez un projet ou une idée de collaboration ?</h2>
+
+                <p>
+                    Je suis intéressé par les initiatives qui associent
+                    gestion durable des ressources naturelles,
+                    recherche appliquée et innovation numérique.
+                </p>
+
+                <a href="contact.html" class="btn btn-primary">
+                    Entrer en contact
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="../index.html" class="logo">
+                    <span class="logo-mark">FC</span>
+                    <span class="logo-text">Franck Coulibaly</span>
+                </a>
+
+                <p>
+                    Ingénieur agronome | Environnement et ressources naturelles.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <a href="../index.html">Accueil</a>
+                <a href="apropos.html">À propos</a>
+                <a href="competences.html">Compétences</a>
+                <a href="projets.html">Projets</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>Retrouvez ici mes coordonnées professionnelles.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="current-year">2026</span>
+                Franck Emmanuel Coulibaly. Tous droits réservés.
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/projets.js"></script>
+
+</body>
+</html>

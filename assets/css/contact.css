@@ -1,0 +1,531 @@
+
+/* =========================================================
+   PAGE CONTACT
+   Portfolio de Franck Emmanuel Coulibaly
+========================================================= */
+
+
+/* =========================================================
+   1. BANNIÈRE
+========================================================= */
+
+.contact-hero {
+    padding: 110px 0;
+    color: var(--white);
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(0, 59, 44, 0.93),
+            rgba(0, 59, 44, 0.88)
+        ),
+        url("../images/foret-banniere.jpg") center/cover no-repeat;
+}
+
+.contact-hero .container {
+    max-width: 850px;
+}
+
+.contact-hero .section-label {
+    color: var(--accent-color);
+}
+
+.contact-hero h1 {
+    margin: 15px 0;
+    color: var(--white);
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.contact-hero p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. INTRODUCTION
+========================================================= */
+
+.contact-intro .section-heading {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.contact-intro .section-heading p {
+    line-height: 1.85;
+}
+
+
+/* =========================================================
+   3. SECTION PRINCIPALE
+========================================================= */
+
+.contact-section {
+    background: var(--light-green);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 45px;
+}
+
+
+/* =========================================================
+   4. INFORMATIONS DE CONTACT
+========================================================= */
+
+.contact-information {
+    padding: 20px 0;
+}
+
+.contact-information h2 {
+    margin: 12px 0 18px;
+    color: var(--primary-color);
+    font-size: 1.9rem;
+}
+
+.contact-description {
+    margin-bottom: 30px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+.contact-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.contact-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 12px;
+    font-size: 1.2rem;
+}
+
+.contact-info-item h3 {
+    margin-bottom: 6px;
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+.contact-info-item p {
+    color: var(--text-light);
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.contact-info-item a {
+    color: var(--secondary-color);
+    transition: color 0.3s ease;
+}
+
+.contact-info-item a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   5. RÉSEAUX SOCIAUX
+========================================================= */
+
+.social-contact {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border-color);
+}
+
+.social-contact h3 {
+    margin-bottom: 18px;
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    color: var(--white);
+    background: var(--secondary-color);
+    border-radius: 50%;
+    font-size: 1.05rem;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+    background: var(--primary-color);
+}
+
+
+/* =========================================================
+   6. CONTENEUR DU FORMULAIRE
+========================================================= */
+
+.contact-form-container {
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.form-heading {
+    margin-bottom: 28px;
+}
+
+.form-heading h2 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+    font-size: 1.65rem;
+}
+
+.form-heading p {
+    color: var(--text-light);
+    font-size: 0.93rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   7. CHAMPS DU FORMULAIRE
+========================================================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.contact-form label {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.contact-form input:not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    color: var(--text-color);
+    background: #FAFCFA;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.92rem;
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.contact-form input:not([type="checkbox"]),
+.contact-form select {
+    min-height: 48px;
+}
+
+.contact-form textarea {
+    min-height: 160px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(7, 91, 59, 0.1);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #98A59D;
+}
+
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   8. CONSENTEMENT
+========================================================= */
+
+.form-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.form-consent input {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    margin-top: 3px;
+    accent-color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.form-consent label {
+    color: var(--text-light);
+    font-size: 0.82rem;
+    font-weight: 400;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   9. BOUTON D'ENVOI
+========================================================= */
+
+.submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+}
+
+.submit-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================================
+   10. RETOUR DU FORMULAIRE
+========================================================= */
+
+.form-feedback {
+    display: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.form-feedback.success {
+    display: block;
+    color: #24613E;
+    background: #E6F4EA;
+    border: 1px solid #B8DFC4;
+}
+
+.form-feedback.error {
+    display: block;
+    color: #9A3030;
+    background: #FCEAEA;
+    border: 1px solid #EEC2C2;
+}
+
+
+/* =========================================================
+   11. DOMAINES DE COLLABORATION
+========================================================= */
+
+.collaboration-section {
+    background: var(--white);
+}
+
+.collaboration-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.collaboration-card {
+    padding: 28px 22px;
+    background: var(--light-green);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.collaboration-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.collaboration-card > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    color: var(--secondary-color);
+    background: var(--soft-green);
+    border-radius: 50%;
+    font-size: 1.5rem;
+}
+
+.collaboration-card h3 {
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.collaboration-card p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   12. RESPONSIVE DESIGN
+========================================================= */
+
+@media screen and (max-width: 1100px) {
+
+    .contact-grid {
+        gap: 30px;
+    }
+
+    .collaboration-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .contact-hero {
+        padding: 80px 0;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-information {
+        padding-bottom: 15px;
+    }
+
+    .contact-form-container {
+        padding: 28px;
+    }
+
+}
+
+
+@media screen and (max-width: 520px) {
+
+    .contact-hero {
+        padding: 65px 0;
+    }
+
+    .contact-hero p {
+        font-size: 0.95rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-container {
+        padding: 22px 18px;
+    }
+
+    .form-heading h2 {
+        font-size: 1.4rem;
+    }
+
+    .collaboration-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-item {
+        gap: 13px;
+    }
+
+    .contact-info-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 1rem;
+    }
+
+}
+
+
+/* =========================================================
+   13. ACCESSIBILITÉ
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .social-links a,
+    .submit-button,
+    .collaboration-card {
+        transition: none;
+    }
+
+    .social-links a:hover,
+    .submit-button:hover,
+    .collaboration-card:hover {
+        transform: none;
+    }
+
+}
