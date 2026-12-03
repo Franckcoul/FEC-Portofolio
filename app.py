@@ -100,7 +100,9 @@ def home():
 @app.route("/pages/<page_name>")
 def pages(page_name):
     if page_name not in PAGES:
-        return "Page introuvable", 404
+            return "Page introuvable", 404
+
+
 
     return send_from_directory(BASE_DIR / "pages", page_name)
 
