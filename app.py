@@ -9,6 +9,7 @@ import os
 from functools import wraps
 from flask import session, redirect
 from werkzeug.security import check_password_hash
+from dotenv import load_dotenv
 
 # --------------------------------------------------
 # 1. CONFIGURATION
@@ -17,6 +18,9 @@ from werkzeug.security import check_password_hash
 BASE_DIR = Path(__file__).resolve().parent
 DATABASE_DIR = BASE_DIR / "instance"
 DATABASE_PATH = DATABASE_DIR / "portfolio.db"
+
+# Chargement du fichier .env
+load_dotenv(BASE_DIR / ".env", override=True)
 
 app = Flask(__name__)
 
